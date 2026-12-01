@@ -62,7 +62,7 @@ def e(B,W,K,s):
  return y if s==0 else-y
 def s(B,W,K,d,a,b,p,q,y):
  N[0]+=1
- if N[0]>4000:raise X
+ if N[0]>5000:raise X
  if q>=40:return 0
  if d<0:d=0
  v=g(B,W,K,y)
