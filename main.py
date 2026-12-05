@@ -19,7 +19,7 @@ for q in range(32):
    t=x*4+(y-(x&1))//2;S[q][d]=t
    x+=a;y+=b
    if 0<=x<8 and 0<=y<8:M[q][d]=t;L[q][d]=x*4+(y-(x&1))//2
-T=100000;N=[0];C={};Z=[0]*256;H=[0]*2048
+T=10**5;N=[0];C={};Z=[0]*256;H=[0]*2048
 I=[[(0,1),(2,3)],[(0,1,2,3)]*2]
 class X(Exception):pass
 def j(q,s,g,d,o,t,a,z):
@@ -56,7 +56,7 @@ def e(B,W,K,s):
  a=0;p=0;m=B|W
  while m:
   l=m&-m;q=l.bit_length()-1;m^=l;u=1 if(B>>q)&1 else-1
-  if(K>>q)&1:a+=u*150;p+=u*G[q if u>0 else 31-q]
+  if(K>>q)&1:a+=u*175;p+=u*2*G[q if u>0 else 31-q]
   else:a+=u*100;p+=u*V[q if u>0 else 31-q]
  n=(B|W).bit_count();y=a+p+int(a*(24-n)/96)
  return y if s==0 else-y
